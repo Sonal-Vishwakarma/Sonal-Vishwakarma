@@ -7,7 +7,7 @@
   <a href="mailto:vishwakarmasonal93@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-I'm a Full Stack Developer at **SoftDef** (New Delhi, India), building **Funotel**, a travel and experience booking
+I'm a Full Stack Developer at **SoftDef**, based in New Delhi, India, building **Funotel**, a travel and experience booking
 platform, end to end: the Next.js + TypeScript web app and its Node.js / Express APIs, integrations and data. I also build AI features with LLMs.
 
 ## What I work on at SoftDef
