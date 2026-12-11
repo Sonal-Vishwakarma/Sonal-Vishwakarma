@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Sonal Vishwakarma</h1>
-<h3 align="center">Full Stack Developer · Next.js · React · TypeScript · Node.js · PostgreSQL · MongoDB · Redis</h3>
+<h3 align="center">Full Stack Developer (Frontend + Backend) · Next.js · React · TypeScript · Node.js · PostgreSQL · MongoDB · Redis</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sonal-vishwakarma-187274213/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -8,7 +8,7 @@
 </p>
 
 I'm a Full Stack Developer at **SoftDef**, based in New Delhi, India, building **Funotel**, a travel and experience booking
-platform. I handle both the frontend and the backend: the Next.js + TypeScript web app and its Node.js / Express APIs, integrations and data. I also build AI features with LLMs.
+platform. **I work on both the frontend and the backend:** the Next.js + TypeScript web app and its Node.js / Express APIs, integrations and data. I also build AI features with LLMs.
 
 ## Funotel Web Platform at SoftDef (frontend + backend)
 
