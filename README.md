@@ -1,6 +1,6 @@
 # Hi, I'm Sonal Vishwakarma
 
-**Full Stack Developer at SoftDef** · Noida, India
+**Full Stack Developer at SoftDef** · New Delhi, India
 I build web apps with **React, Next.js, TypeScript and Node.js**, and AI features with LLMs.
 
 - At SoftDef I build a supplier management portal: Next.js screens for 12+ modules (bookings, calendar, slots, check-ins, finance, reports, user management) and Node.js APIs with JWT and role-based access.
