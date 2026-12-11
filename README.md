@@ -12,7 +12,9 @@ platform, end to end: the Next.js + TypeScript web app and its Node.js / Express
 
 ## What I work on at SoftDef
 
-> The code is private to SoftDef, so here's what each piece does and how it's built.
+> The code is private to SoftDef, so here's what each piece does and how it's built. Full project showcases:
+> [Funotel booking platform](https://github.com/Sonal-Vishwakarma/funotel-booking-platform) ·
+> [Funotel supplier portal](https://github.com/Sonal-Vishwakarma/funotel-supplier-portal)
 
 Funotel lets customers find and book events, sports, play courts, dining, hotels, villas, holiday packages, activities,
 visa, travel insurance, rentals and an AI trip planner in one place, with personal recommendations and their own country,
@@ -42,6 +44,8 @@ currency and services.
 
 | Project | What it does | Stack |
 |---|---|---|
+| [Funotel](https://github.com/Sonal-Vishwakarma/funotel-booking-platform) (SoftDef, showcase) | Travel and experience booking platform: 20+ modules, REST APIs, payments, supplier integrations, 400+ tests | Next.js, TypeScript, Node.js, PostgreSQL, MongoDB, Redis |
+| [Funotel Supplier Portal](https://github.com/Sonal-Vishwakarma/funotel-supplier-portal) (SoftDef, showcase) | Supplier side of Funotel: services, bookings, check-ins, finance and reports in 12+ modules | Next.js, TypeScript, Material UI, AG Grid |
 | [Workday AI Autofill](https://github.com/Sonal-Vishwakarma/AI-powered-Chrome-Extension) | Reads a resume in the browser, structures it with an LLM, and fills Workday job forms by field meaning, with a review screen before anything is filled | TypeScript, React, Manifest V3, OpenAI API |
 | [Campaign URL Manager](https://github.com/Sonal-Vishwakarma/Campaign_Project_Frontend_backend) | Tracked campaign links that count every click, with admin and candidate views and API tests | MongoDB, Express 5, React 19, Node.js |
 | [MovieDB](https://github.com/Sonal-Vishwakarma/MovieDB-Website) | Movie explorer with search, top-rated and upcoming lists, movie and actor pages | React, Redux Toolkit, Tailwind CSS, TMDB API |
