@@ -5,7 +5,6 @@ I build web apps with **React, Next.js, TypeScript and Node.js**, and AI feature
 
 - At SoftDef I build a supplier management portal: Next.js screens for 12+ modules (bookings, calendar, slots, check-ins, finance, reports, user management) and Node.js APIs with JWT and role-based access.
 - I built an AI Chrome extension that reads a resume and fills Workday job forms by field meaning.
-- Top Performer of my internship cohort at BluePi Consulting.
 
 ## Tech
 - **Frontend:** React · Next.js · TypeScript · JavaScript · Redux Toolkit · Tailwind CSS · Material UI · AG Grid
