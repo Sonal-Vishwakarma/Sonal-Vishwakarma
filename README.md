@@ -8,9 +8,9 @@
 </p>
 
 I'm a Full Stack Developer at **SoftDef**, based in New Delhi, India, building **Funotel**, a travel and experience booking
-platform, end to end: the Next.js + TypeScript web app and its Node.js / Express APIs, integrations and data. I also build AI features with LLMs.
+platform. I handle both the frontend and the backend: the Next.js + TypeScript web app and its Node.js / Express APIs, integrations and data. I also build AI features with LLMs.
 
-## What I work on at SoftDef
+## Funotel Web Platform at SoftDef (frontend + backend)
 
 > The code is private to SoftDef, so here's what each piece does and how it's built. Full project showcases:
 > [Funotel booking platform](https://github.com/Sonal-Vishwakarma/funotel-booking-platform) ·
