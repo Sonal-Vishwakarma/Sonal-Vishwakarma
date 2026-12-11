@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Sonal Vishwakarma</h1>
-<h3 align="center">Full Stack Developer · React · Next.js · TypeScript · Node.js · MongoDB · AI-powered web apps</h3>
+<h3 align="center">Full Stack Developer · Next.js · React · TypeScript · Node.js · PostgreSQL · MongoDB · Redis</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sonal-vishwakarma-187274213/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -7,27 +7,36 @@
   <a href="mailto:vishwakarmasonal93@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-I'm a Full Stack Developer at **SoftDef** (New Delhi, India), building a supplier management portal end to end:
-the Next.js + TypeScript frontend and its Node.js / Express / MongoDB backend. I also build AI features with LLMs.
+I'm a Full Stack Developer at **SoftDef** (New Delhi, India), building **Funotel**, a travel and experience booking
+platform, end to end: the Next.js + TypeScript web app and its Node.js / Express APIs, integrations and data. I also build AI features with LLMs.
 
 ## What I work on at SoftDef
 
 > The code is private to SoftDef, so here's what each piece does and how it's built.
 
+Funotel lets customers find and book events, sports, play courts, dining, hotels, villas, holiday packages, activities,
+visa, travel insurance, rentals and an AI trip planner in one place, with personal recommendations and their own country,
+currency and services.
+
 | What | How |
 |---|---|
-| **Supplier management portal**: screens for 12+ modules: registration, service setup wizard, bookings, booking calendar, slot management, check-ins, reviews, finance, reports and user management | Next.js, TypeScript, Redux Toolkit, Material UI, AG Grid |
-| **Shared React hooks**: 11 shared hooks and 2 keyboard hooks used across 15 files, removing about 110 lines of duplicated code and adding Escape and arrow-key support | React, TypeScript |
-| **Backend APIs**: REST APIs and MongoDB schemas with indexing for vendor, order and admin workflows | Node.js, Express.js, MongoDB |
-| **Security**: JWT authentication and role-based access control | JWT, Express middleware |
-| **Performance**: API response time cut by 20% through query optimisation, smaller payloads and caching; Next.js hydration (SSR/CSR) mismatches fixed across the app | MongoDB indexing, caching, Next.js |
+| **Customer web app**: main frontend developer for 20+ modules (hotels, dining, events, play, For You, trip planner, visa, insurance, villas, rental, profile, notifications); reusable component library and responsive design system | Next.js 16 (App Router), React, TypeScript, Tailwind CSS v4, Redux Toolkit |
+| **Recommendations**: "My Preference" and "Top Experience" screens with filters, rankings and scrolling card lists | React, TypeScript |
+| **Typed API layer**: every response validated with Zod, every request can be cancelled | Axios, Zod |
+| **Backend APIs**: REST APIs for bookings, users, events, hotels and trip planning | Node.js, Express.js |
+| **Auth and security**: JWT access + refresh tokens, bcrypt, Google OAuth, OIDC SSO, password reset; Next.js API proxy layer (BFF), Content Security Policy, httpOnly cookie sessions | JWT, OAuth, OIDC, CSP |
+| **Integrations**: live hotel and activity search and booking; payments, maps, AI, images, email and SMS | Hotelbeds, HotelsPro, Viator, Razorpay, Paytm, Google Maps, OpenAI, ImageKit, Nodemailer |
+| **Data and deployment**: storage and caching; geo-IP based currency; auto-deploy CI/CD on a VPS | PostgreSQL (Supabase), MongoDB, Redis, Docker, Coolify |
+| **Quality**: 400+ automated tests | Vitest, React Testing Library, ESLint, Prettier |
+| **Supplier portal**: screens for 12+ modules (registration, bookings, calendar, slots, check-ins, finance, reports); 11 shared React hooks; API response time cut by 20% | Next.js, TypeScript, Material UI, AG Grid |
 
 ## Tech I use
 
-**Frontend:** React · Next.js · TypeScript · JavaScript (ES6+) · Redux Toolkit · HTML5 · CSS3 · Tailwind CSS · Material UI · Bootstrap · AG Grid<br>
-**Backend:** Node.js · Express.js · REST APIs · MongoDB · MySQL · JWT<br>
+**Frontend:** Next.js · React · TypeScript · JavaScript (ES6+) · Redux Toolkit · Tailwind CSS · Zod · Axios · Material UI · AG Grid · HTML5 · CSS3<br>
+**Backend:** Node.js · Express.js · REST APIs · JWT · OAuth / OIDC SSO · bcrypt · Razorpay · Paytm<br>
+**Databases:** PostgreSQL (Supabase) · MongoDB · Redis · MySQL<br>
 **AI:** OpenAI API · prompt design · structured (JSON) outputs<br>
-**Tools:** Git / GitHub · Postman · Vite · Vercel · Chrome Extensions (Manifest V3)
+**Tools and DevOps:** Git / GitHub · Docker · Coolify · CI/CD · Vitest · React Testing Library · Postman · Vercel · Chrome Extensions (Manifest V3)
 
 ## Featured projects
 
