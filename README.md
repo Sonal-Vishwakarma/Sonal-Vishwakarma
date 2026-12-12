@@ -46,6 +46,7 @@ currency and services.
 |---|---|---|
 | [Funotel](https://github.com/Sonal-Vishwakarma/funotel-booking-platform) (SoftDef, showcase) | Travel and experience booking platform: 20+ modules, REST APIs, payments, supplier integrations, 400+ tests | Next.js, TypeScript, Node.js, PostgreSQL, MongoDB, Redis |
 | [Funotel Supplier Portal](https://github.com/Sonal-Vishwakarma/funotel-supplier-portal) (SoftDef, showcase) | Supplier side of Funotel: services, bookings, check-ins, finance and reports in 12+ modules | Next.js, TypeScript, Material UI, AG Grid |
+| [Pricing Tool](https://github.com/Sonal-Vishwakarma/bluepi-pricing-tool) (BluePi, showcase) | Internal app for pricing client deals: deals list, cost and price estimates, quote versions, team planning | Next.js, TypeScript, Tailwind CSS, Node.js, MongoDB |
 | [Workday AI Autofill](https://github.com/Sonal-Vishwakarma/AI-powered-Chrome-Extension) | Reads a resume in the browser, structures it with an LLM, and fills Workday job forms by field meaning, with a review screen before anything is filled | TypeScript, React, Manifest V3, OpenAI API |
 | [Campaign URL Manager](https://github.com/Sonal-Vishwakarma/Campaign_Project_Frontend_backend) | Tracked campaign links that count every click, with admin and candidate views and API tests | MongoDB, Express 5, React 19, Node.js |
 | [MovieDB](https://github.com/Sonal-Vishwakarma/MovieDB-Website) | Movie explorer with search, top-rated and upcoming lists, movie and actor pages | React, Redux Toolkit, Tailwind CSS, TMDB API |
@@ -53,7 +54,7 @@ currency and services.
 
 ## Internships
 
-**BluePi Consulting** (Front-End Developer Intern, Feb – Apr 2025): built an internal Pricing Tool for pricing and cost
+**BluePi Consulting** (Front-End Developer Intern, Feb – Apr 2025): built an internal [Pricing Tool](https://github.com/Sonal-Vishwakarma/bluepi-pricing-tool) for pricing and cost
 tracking with React.js, Next.js, TypeScript and Tailwind CSS, plus Node.js / Express REST APIs and MongoDB schemas for
 automated cost estimation; cut page load time by 25% with code splitting, lazy loading and image optimisation.
 
